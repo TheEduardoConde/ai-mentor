@@ -1,0 +1,10 @@
+{
+  "name": "ai-mentor",
+  "version": "0.1.0",
+  "description": "Reviews how you work with Claude Code using your own local session data, then teaches: each suggestion comes with its evidence, the lesson behind it and a way to check that it worked.",
+  "author": { "name": "Eduardo Conde", "url": "https://github.com/TheEduardoConde" },
+  "homepage": "https://github.com/TheEduardoConde/ai-mentor",
+  "repository": "https://github.com/TheEduardoConde/ai-mentor",
+  "license": "MIT",
+  "keywords": ["coaching", "productivity", "usage", "session-review", "context"]
+}

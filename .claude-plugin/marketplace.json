@@ -1,0 +1,12 @@
+{
+  "name": "ai-mentor",
+  "description": "A coach for how you work with Claude Code, based on your own local session data.",
+  "owner": { "name": "Eduardo Conde", "url": "https://github.com/TheEduardoConde" },
+  "plugins": [
+    {
+      "name": "ai-mentor",
+      "source": "./",
+      "description": "Reviews how you work with Claude Code from your own local data, and teaches as it goes."
+    }
+  ]
+}
